@@ -1,0 +1,21 @@
+# Dataset (auto-downloaded at runtime)
+liar_dataset/
+liar_dataset.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
